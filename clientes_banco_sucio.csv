@@ -1,0 +1,11 @@
+ID;Nombre;Edad;IngresoMensual;Ciudad;Genero;ScoreCredito;ProductoContratado;DiasMora
+1;Juan Pérez;35;3500;Lima;M;720;Cuenta Corriente;0
+2;María Gómez;28;2200;Trujillo;F;680;Tarjeta de Crédito;5
+3;Carlos Ruiz;;4500;Arequipa;M;750;Préstamo Personal;30
+4;Ana López;45;1800;;F;580;Cuenta Corriente;60
+5;Luisa Mendoza;33;3100;Lima;F;;Tarjeta de Crédito;0
+6;Roberto Díaz;55;8000;Lima;M;800;Inversión;0
+7;Elena Vargas;29;2500;Chiclayo;F;620;;15
+8;Jorge Torres;38;3300;Lima;M;710;Cuenta Corriente;-1
+9;Claudia Rojas;41;1900;Iquitos;F;590;Tarjeta de Crédito;90
+10;Miguel Soto;30;;Cusco;M;670;Préstamo Personal;0
